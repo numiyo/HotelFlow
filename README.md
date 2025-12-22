@@ -108,8 +108,8 @@ vip1|654321|VIP member|500.00
 1. **克隆仓库**
 
    ```Bash
-   git clone https://github.com/your-username/hotel-management-system.git
-   cd hotel-management-system
+   git clone https://github.com/numiyo/HotelFlow.git
+   cd HotelFlow
    ```
 
 2. **编译代码**
